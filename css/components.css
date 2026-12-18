@@ -1,0 +1,26 @@
+.site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); border-bottom: 1px solid var(--border); backdrop-filter: blur(14px); }
+.nav { min-height: 76px; display: flex; align-items: center; gap: 28px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; color: #081126; background: var(--accent); }
+.nav-links { display: flex; align-items: center; justify-content: flex-end; gap: 24px; list-style: none; margin-left: auto; }
+.nav-links a { color: var(--muted); font-size: .94rem; font-weight: 650; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.theme-btn, .menu-toggle { border: 1px solid var(--border); color: var(--text); background: var(--surface); border-radius: 10px; width: 42px; height: 42px; cursor: pointer; }
+.theme-btn { font-size: 1.15rem; }
+.menu-toggle { display: none; padding: 10px; }
+.menu-toggle span { display: block; height: 2px; margin: 4px 0; background: var(--text); }
+.site-footer { border-top: 1px solid var(--border); padding: 25px 0; background: var(--surface-alt); }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; color: var(--muted); font-size: .9rem; }
+.footer-links { display: flex; gap: 18px; }
+.footer-links a:hover { color: var(--accent); }
+.floating-actions { position: fixed; right: 22px; bottom: 22px; z-index: 15; display: grid; gap: 10px; }
+.floating-button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; background: var(--surface); color: var(--text); box-shadow: var(--shadow); cursor: pointer; font-size: 1.2rem; }
+.floating-button:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 760px) {
+  .nav { min-height: 68px; gap: 10px; }
+  .menu-toggle { display: block; margin-left: auto; }
+  .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; margin: 0; padding: 18px 22px 22px; background: var(--surface); border-bottom: 1px solid var(--border); flex-direction: column; align-items: stretch; gap: 14px; }
+  .nav-links.open { display: flex; }
+  .theme-btn { flex: 0 0 42px; }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
